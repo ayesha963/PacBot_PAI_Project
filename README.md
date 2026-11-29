@@ -16,4 +16,4 @@ Built with: Arduino Uno, L298N, 2 IR sensors, HC-SR04, reed switch, 16x2 I2C LCD
 
 How to run it: open PacBot.ino in the Arduino IDE, install the LiquidCrystal_I2C library, upload to an Uno, and press the button to start. Serial debug runs at 115200 baud.
 
-Built by Haroon Rohail, Ayesha Aziz, Mahnoor Malik, Sarah Shafqat and Gaiti Afroz.
+Built by Ayesha Aziz, Haroon Rohail, Mahnoor Malik, Sarah Shafqat and Gaiti Afroz.
