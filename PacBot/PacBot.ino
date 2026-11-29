@@ -39,7 +39,7 @@ const int GHOST_CM       = 15;
 const unsigned long FINISH_MS      = 100; // both sensors black this long = finish bar
 const unsigned long FINISH_GRACE   = 1500; // ignore the finish bar for the first 1.5 s of a run
 
-const int PELLET_POINTS = 1;
+const int PELLET_POINTS = 10;
 const unsigned long PELLET_COOLDOWN_MS = 450;
 
 // ---------------- STATE ----------------
